@@ -1,0 +1,17 @@
+<?php
+namespace Database\Seeders;
+use Illuminate\Database\Seeder;
+use App\Models\Admin;
+use Illuminate\Support\Facades\Hash;
+class AdminSeeder extends Seeder
+{
+    public function run(): void
+    {
+        Admin::create([
+            'nama' => 'Admin Utama',
+            'email' => 'admin@pariwisata.com',
+            'password' => Hash::make('password'),
+            'no_telepon' => '08123456789',
+        ]);
+    }
+}
