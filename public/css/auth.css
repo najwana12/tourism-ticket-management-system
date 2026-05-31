@@ -1,0 +1,143 @@
+/* public/css/auth.css */
+
+/* --- Animasi Background Gradien --- */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.auth-page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Warna gradien yang lembut dan modern */
+    background: linear-gradient(-45deg, #303030, #cf5809, #424242, #ff7700);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- Konten Utama --- */
+.auth-page main {
+    flex-grow: 1; /* Mendorong footer ke bawah */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.auth-container {
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    max-width: 900px;
+    width: 100%;
+    min-height: 500px;
+}
+
+.auth-info {
+    flex: 1;
+    background: linear-gradient(to right, #000000, #fd6500);
+    color: white;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.auth-info h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.auth-info p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.auth-form-container {
+    flex: 1;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-form-container h4 {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Styling Form --- */
+.auth-form-container .form-control {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.auth-form-container .form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.auth-form-container .btn {
+    border-radius: 10px;
+    padding: 0.75rem;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.auth-form-container .btn-primary {
+    background: linear-gradient(to right, #ff6021, #030303);
+    border: none;
+}
+
+.auth-form-container .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.auth-form-container .btn-dark {
+    background: linear-gradient(to right, #434343, #000000);
+    border: none;
+}
+
+.auth-form-container .btn-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.auth-form-container .card-footer {
+    background-color: transparent;
+    border: none;
+    text-align: center;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+        margin: 1rem;
+    }
+    .auth-info {
+        padding: 2rem;
+    }
+    .auth-form-container {
+        padding: 2rem;
+    }
+}
